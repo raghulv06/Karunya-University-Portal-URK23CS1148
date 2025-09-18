@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title > 🤖University Event Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images (1).png" type="image/png">
+
+</head>
+<body>
+  <nav>
+    
+  </nav>
+  <section class="banner">
+    <h1>Welcome to Karunya Tech Fest</h1>
+    <img src="KITS,P2025.jpg.pagespeed.ce.sXqfY6Z0x3.jpg" alt="Banner">
+  </section>
+  
+ 
+  <section class="gallery">
+    <img src="C:\Users\urk23cs1148\Desktop\University Portal\images.png" alt="Image 1">
+    <img src="images (1).png" alt="Image 2">
+    <img src="images (2).png" alt="Image 3">
+
+  </section>
+
+  <form class="login-box">
+    <input type="text" placeholder="Username" name="username">
+    <input type="password" placeholder="Password" name="password">
+    <button type="submit">Login</button>
+  </form>
+
+  <section class="intro">
+    <p>Join our annual Tech Fest for exciting competitions and workshops!</p>
+  </section>
+  <form id="regForm" method="post" action="serverlogic">
+    <fieldset>
+      <legend>Registration</legend>
+      <label for="name">Name:</label>
+      <input type="text" name="name" id="name" required><br>
+      <label for="email">Email:</label>
+      <input type="email" name="email" id="email" required pattern="[^@]+@[^@]+\.[a-zA-Z]{2,6}"><br>
+      <label for="phone">Phone:</label>
+      <input type="tel" name="phone" id="phone" required pattern="[0-9]{10}"><br>
+      <label>Event Choice:</label>
+      <input type="radio" name="event" value="Coding" required> Coding
+      <input type="radio" name="event" value="Robotics" required> Robotics<br>
+      <label>Preferences:</label>
+      <input type="checkbox" name="pref1" value="Workshop"> Workshop
+      <input type="checkbox" name="pref2" value="Hackathon"> Hackathon
+      <input type="checkbox" name="pref3" value="Quiz"> Quiz
+      <input type="checkbox" name="pref4" value="GuestTalk"> Guest Talk<br>
+      <label for="photo">Photo Upload:</label>
+      <input type="file" name="photo" id="photo" accept="image/*"><br>
+      <label for="bio">Bio:</label>
+      <textarea name="bio" id="bio"></textarea><br>
+      <label for="year">Year:</label>
+      <select name="year" id="year">
+        <option>1st</option>
+        <option>2nd</option>
+        <option>3rd</option>
+        <option>4th</option>
+        <option>PG</option>
+      </select><br>
+      <progress id="progressBar" value="0" max="5"></progress><br>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </fieldset>
+  </form>
+  <section class="utilities">
+    <h2>BMI Calculator</h2>
+    <input type="number" id="height" placeholder="Height (cm)">
+    <input type="number" id="weight" placeholder="Weight (kg)">
+    <button onclick="calcBMI()">Calculate BMI</button>
+    <div id="bmiResult"></div>
+    <h2>Currency Converter</h2>
+    <input type="number" id="amount" placeholder="USD">
+    <button id="convertBtn">Convert to INR</button>
+    <div id="currencyResult"></div>
+  </section>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
